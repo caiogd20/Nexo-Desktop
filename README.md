@@ -23,13 +23,13 @@ Atualmente, o projeto está em sua fase inicial, com uma estrutura básica utili
 
 ## Tecnologias
 
-| Tecnologia | Utilização |
-|---|---|
-| Electron 45 | Aplicação desktop |
-| TypeScript 7 | Linguagem principal |
-| Node.js | Ambiente de execução |
-| HTML | Interface inicial |
-| npm | Gerenciamento de dependências |
+| Tecnologia   | Utilização                    |
+| ------------ | ----------------------------- |
+| Electron 45  | Aplicação desktop             |
+| TypeScript 7 | Linguagem principal           |
+| Node.js      | Ambiente de execução          |
+| HTML         | Interface inicial             |
+| npm          | Gerenciamento de dependências |
 
 ### Configurações técnicas
 
@@ -106,11 +106,11 @@ npm run build
 
 ## Scripts disponíveis
 
-| Comando | Descrição |
-|---|---|
-| `npm install` | Instala as dependências |
-| `npm run build` | Compila o TypeScript |
-| `npm start` | Compila e inicia o Electron |
+| Comando         | Descrição                   |
+| --------------- | --------------------------- |
+| `npm install`   | Instala as dependências     |
+| `npm run build` | Compila o TypeScript        |
+| `npm start`     | Compila e inicia o Electron |
 
 ## Segurança
 

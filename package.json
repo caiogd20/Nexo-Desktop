@@ -1,18 +1,20 @@
 {
-  "name": "nexo-desktop",
-  "version": "1.0.0",
-  "description": "Assistente de inteligência artificial para Windows",
-  "main": "dist/main.js",
-  "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "start": "npm run build && electron ."
-  },
-  "devDependencies": {
-    "@types/node": "^26.6.12",
-    "electron": "^45.8.2",
-    "typescript": "^7.1.2"
-  },
-  "allowScripts": {
-    "electron@45.8.2": true
-  }
+    "name": "nexo-desktop",
+    "version": "1.0.0",
+    "description": "Assistente de inteligência artificial para Windows",
+    "main": "dist/main/main.js",
+    "scripts": {
+        "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+        "copy": "node -e \"require('fs').cpSync('src/renderer','dist/renderer',{recursive:true,filter:f=>!f.endsWith('.ts')})\"",
+        "build": "npm run clean && tsc -p tsconfig.json && npm run copy",
+        "start": "npm run build && electron ."
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "electron": "^45.8.2",
+        "typescript": "^7.1.2"
+    },
+    "allowScripts": {
+        "electron@45.8.2": true
+    }
 }

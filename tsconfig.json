@@ -1,17 +1,18 @@
 {
-  "compilerOptions": {
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
-    "target": "es2022",
-    "rootDir": "src",
-    "outDir": "dist",
-    "types": ["node"],
-    "sourceMap": true,
-    "esModuleInterop": true,
-    "verbatimModuleSyntax": false,
-    "strict": true,
-    "skipLibCheck": true,
-    "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true
-  }
+    "compilerOptions": {
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "target": "es2022",
+        "rootDir": "src",
+        "outDir": "dist",
+        "types": ["node"],
+        "sourceMap": true,
+        "esModuleInterop": true,
+        "verbatimModuleSyntax": false,
+        "strict": true,
+        "skipLibCheck": true,
+        "noUncheckedIndexedAccess": true,
+        "exactOptionalPropertyTypes": true
+    },
+    "include": ["src"]
 }
