@@ -1,11 +1,14 @@
-import { app, BrowserWindow } from "electron";
+import { app, BrowserWindow,ipcMain } from "electron";
 import path from "node:path";
+
+ipcMain.handle("app:get-version",()=>app.getVersion())
 
 function createWindow() {
   const window = new BrowserWindow({
     width: 800,
     height: 600,
     webPreferences: {
+      preload: path.join(__dirname, "preload.js"),
       contextIsolation: true,
       nodeIntegration: false,
       sandbox: true,

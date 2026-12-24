@@ -3,9 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Electron Starter</title>
+    <title>Nexo Desktop</title>
   </head>
   <body>
-    <h1>Electron está pronto</h1>
+    <p id="version"></p>
+
+    <script>
+      window.nexo.getVersion().then((version)=>
+    document.getElementById("version").textContent=version)
+    </script>
   </body>
 </html>
